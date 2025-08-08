@@ -1,0 +1,26 @@
+.sun{
+    background-color:black;
+    text-align: center;
+}
+.b{
+    color: blue;
+}
+.g{
+    color: green;
+}
+.y{
+    color: yellow;
+}
+.p{
+    color: purple;
+}
+.r{
+    color: red;
+}
+.or{
+    border-color: green;
+    width: 55px;
+}
+.ki{
+    color: white;
+}
